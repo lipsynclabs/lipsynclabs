@@ -3,5 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/'
+  // Relative asset paths support both root hosting and project-site subpaths.
+  base: './'
 })
