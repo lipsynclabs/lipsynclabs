@@ -10,6 +10,7 @@
 <meta name="description" content="Premium AI-powered video dubbing, multilingual lip synchronization and 4K Ultra HD video localization by LipSync Labs.">
 
 <meta name="theme-color" content="#08080c">
+<link rel="stylesheet" href="/src/site-overrides.css">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -647,6 +648,256 @@ nav {
   margin: 20px auto 28px;
 }
 
+
+.ui-icon {
+  width: 20px; height: 20px; display: inline-block; flex: 0 0 auto;
+  fill: none; stroke: currentColor; stroke-width: 1.7;
+  stroke-linecap: round; stroke-linejoin: round; vertical-align: middle;
+}
+.menu-svg { width: 22px; height: 22px; }
+.chip-icon .ui-icon, .trust-item .ui-icon, .service-icon .ui-icon,
+.industry .ui-icon, .quality-point .ui-icon { width: 21px; height: 21px; }
+.pricing-features li::before { border: 0; }
+
+/* PRICING */
+.pricing-section {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(17,16,27,.52), rgba(8,8,12,.18));
+}
+
+.pricing-intro {
+  text-align: center;
+}
+
+.pricing-intro .section-description {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.poc-banner {
+  max-width: 760px;
+  margin: 36px auto 0;
+  padding: 20px 24px;
+  border: 1px solid rgba(91,213,166,.28);
+  border-radius: 13px;
+  background: rgba(39,176,125,.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.poc-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: #72e5b5;
+  background: rgba(74,213,157,.13);
+  font-size: 21px;
+}
+
+.poc-icon .ui-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.poc-banner strong {
+  display: block;
+  color: #8de9c2;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.poc-banner span {
+  color: #d5e8df;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 920px;
+  margin: 48px auto 0;
+  align-items: stretch;
+}
+
+.pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 34px;
+  border: 1px solid rgba(255,255,255,.11);
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(24,23,35,.96), rgba(13,13,20,.96));
+  box-shadow: 0 20px 65px rgba(0,0,0,.18);
+}
+
+.pricing-card.featured {
+  border-color: rgba(157,111,255,.62);
+  box-shadow: 0 20px 70px rgba(110,70,210,.13);
+}
+
+.pricing-kicker {
+  color: #b99aff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.pricing-card h3 {
+  margin-top: 13px;
+  min-height: 60px;
+  display: flex;
+  align-items: flex-start;
+  font: 700 23px/1.3 'Manrope', sans-serif;
+}
+
+.pricing-card .plan-description {
+  min-height: 72px;
+  margin-top: 12px;
+  color: #c8c8d4;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.pricing-amount {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 25px 0 8px;
+}
+
+.pricing-amount strong {
+  font: 800 clamp(42px, 5vw, 55px)/1 'Manrope', sans-serif;
+  letter-spacing: -2px;
+}
+
+.pricing-amount span {
+  color: #b9bac8;
+  font-size: 13px;
+}
+
+.pricing-basis {
+  color: #aaaaba;
+  font-size: 12px;
+}
+
+.pricing-divider {
+  height: 1px;
+  background: var(--line);
+  margin: 25px 0;
+}
+
+.pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.pricing-features li {
+  color: #e4e4ed;
+  font-size: 13px;
+  line-height: 1.55;
+  display: block;
+}
+
+/* Completely remove arrows and decorative markers */
+.pricing-features li::before {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+}
+
+.pricing-card .btn {
+  width: 100%;
+  margin-top: auto;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.enterprise-card {
+  max-width: 920px;
+  margin: 22px auto 0;
+  padding: 29px 32px;
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 15px;
+  background: linear-gradient(110deg, rgba(83,57,135,.2), rgba(20,20,29,.88));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.enterprise-card h3 {
+  font: 700 21px 'Manrope', sans-serif;
+  margin: 7px 0;
+}
+
+.enterprise-card p {
+  color: #c9c9d5;
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 590px;
+}
+
+.enterprise-card .btn {
+  flex: 0 0 auto;
+}
+
+.pricing-footnote {
+  margin: 20px auto 0;
+  max-width: 850px;
+  color: #aaaaba;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    margin-top: 32px;
+  }
+
+  .pricing-card {
+    padding: 27px 23px;
+  }
+
+  .pricing-card h3 {
+    min-height: 0;
+  }
+
+  .pricing-card .plan-description {
+    min-height: 0;
+  }
+
+  .poc-banner {
+    align-items: flex-start;
+    padding: 17px;
+  }
+
+  .enterprise-card {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px 22px;
+  }
+
+  .enterprise-card .btn {
+    width: 100%;
+  }
+}
+
+
 /* CONTACT */
 
 .contact-grid {
@@ -956,6 +1207,7 @@ footer {
       <a href="#services">Services</a>
       <a href="#technology">Technology</a>
       <a href="#industries">Industries</a>
+        <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
     </div>
 
@@ -964,7 +1216,7 @@ footer {
     </a>
 
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
-      ☰
+      <svg class="ui-icon menu-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
 
   </div>
@@ -1001,8 +1253,8 @@ footer {
       </div>
 
       <div class="hero-note">
-        4K UHD WORKFLOWS &nbsp;·&nbsp;
-        AI LIP SYNC &nbsp;·&nbsp;
+        4K UHD WORKFLOWS &nbsp;&nbsp;
+        AI LIP SYNC &nbsp;&nbsp;
         MULTILINGUAL DUBBING
       </div>
 
@@ -1016,7 +1268,7 @@ footer {
       <div class="visual-glow"></div>
 
       <div class="floating-chip chip-one">
-        <div class="chip-icon">✧</div>
+        <div class="chip-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4V8Z"/></svg></div>
         <div class="chip-title">AI Lip Synchronization</div>
         <div class="chip-sub">Facial movement technology</div>
       </div>
@@ -1038,7 +1290,7 @@ footer {
       </div>
 
       <div class="floating-chip chip-two">
-        <div class="chip-icon">◈</div>
+        <div class="chip-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></svg></div>
         <div class="chip-title">4K UHD Workflows</div>
         <div class="chip-sub">High-resolution video support</div>
       </div>
@@ -1050,23 +1302,23 @@ footer {
 
 
 <!-- CAPABILITIES STRIP -->
-
 <div class="trust-strip">
   <div class="container trust-inner">
 
-    <div class="trust-item"><span>✧</span> AI-Powered Lip Sync</div>
-    <div class="trust-item"><span>◈</span> 4K UHD Footage</div>
-    <div class="trust-item"><span>◎</span> Multilingual Dubbing</div>
-    <div class="trust-item"><span>⌘</span> Professional Workflows</div>
+    <div class="trust-item"><span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 9h6v6H9zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span> AI-Powered Lip Sync</div>
+
+    <div class="trust-item"><span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/></svg></span> 4K UHD Footage</div>
+
+    <div class="trust-item"><span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7a5 5 0 1 0 5 5"/><path d="M12 12 21 3M16 3h5v5"/></svg></span> Multilingual Dubbing</div>
+
+    <div class="trust-item"><span><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></span> Professional Workflows</div>
 
   </div>
 </div>
 
 
 <!-- SERVICES -->
-
 <section class="section" id="services">
-
   <div class="container">
 
     <span class="section-label reveal">What We Do</span>
@@ -1085,57 +1337,39 @@ footer {
     <div class="services-grid">
 
       <div class="service-card reveal">
-        <div class="service-icon">◉</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v2a2 2 0 0 0 2 2h2v-6H5"/><path d="M19 10a7 7 0 0 0-14 0M17 16h2a2 2 0 0 0 2-2v-3a9 9 0 0 0-18 0"/><path d="M9 18c1.5 2 4.5 2 6 0"/></svg></div>
         <h3>AI Lip Synchronization</h3>
-        <p>
-          Synchronize facial movements with translated dialogue
-          to create natural-looking multilingual video experiences.
-        </p>
+        <p>Synchronize facial movements with translated dialogue to create natural-looking multilingual video experiences.</p>
       </div>
 
       <div class="service-card reveal">
-        <div class="service-icon">♫</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M3 10h3M3 7h3"/></svg></div>
         <h3>Multilingual AI Dubbing</h3>
-        <p>
-          Transform your original audio into different languages
-          while maintaining a natural and engaging viewing experience.
-        </p>
+        <p>Transform your original audio into different languages while maintaining a natural and engaging viewing experience.</p>
       </div>
 
       <div class="service-card reveal">
-        <div class="service-icon">4K</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/><path d="M10 10h4v4h-4z"/></svg></div>
         <h3>4K Ultra HD Processing</h3>
-        <p>
-          Professional workflows for high-resolution footage,
-          including 4K UHD video projects.
-        </p>
+        <p>Professional workflows for high-resolution footage, including 4K UHD video projects.</p>
       </div>
 
       <div class="service-card reveal">
-        <div class="service-icon">◎</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></div>
         <h3>Video Localization</h3>
-        <p>
-          Adapt your video content for international audiences
-          through localized audio and synchronized visuals.
-        </p>
+        <p>Adapt your video content for international audiences through localized audio and synchronized visuals.</p>
       </div>
 
       <div class="service-card reveal">
-        <div class="service-icon">▶</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3V9Z"/><path d="M7 2v3M17 2v3M7 19v3M17 19v3"/></svg></div>
         <h3>Advertising & Commercials</h3>
-        <p>
-          Localize promotional videos, brand campaigns,
-          product advertisements and commercial productions.
-        </p>
+        <p>Localize promotional videos, brand campaigns, product advertisements and commercial productions.</p>
       </div>
 
       <div class="service-card reveal">
-        <div class="service-icon">▣</div>
+        <div class="service-icon"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/><path d="m10 9 5 3-5 3V9Z"/></svg></div>
         <h3>Film & Entertainment</h3>
-        <p>
-          AI-assisted dubbing and lip-sync workflows for
-          films, documentaries, web series and entertainment.
-        </p>
+        <p>AI-assisted dubbing and lip-sync workflows for films, documentaries, web series and entertainment.</p>
       </div>
 
     </div>
@@ -1167,26 +1401,56 @@ footer {
     </div>
 
 
-    <!-- INTERACTIVE COMPARISON VISUAL -->
-      <div class="quality-list">
+<!-- INTERACTIVE COMPARISON VISUAL -->
+<div class="quality-list">
 
-        <div class="quality-point">
-          <span>        ✦</span>    4K Ultra HD footage support
-        </div>
+  <div class="quality-point">
+    <span>
+      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2.5" y="5" width="19" height="13" rx="2"/>
+        <path d="M8 21h8M12 18v3"/>
+        <path d="M6.5 10h2v4h-2zM11 10h2v4h-2zM15.5 10h2v4h-2z"/>
+      </svg>
+    </span>
+    4K Ultra HD footage support
+  </div>
 
-        <div class="quality-point">
-          <span>        ✦</span>     Natural-looking facial synchronization
-        </div>
+  <div class="quality-point">
+    <span>
+      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3a8 8 0 0 0-8 8v3a2 2 0 0 0 2 2h1v-5H5"/>
+        <path d="M19 11a7 7 0 0 0-14 0"/>
+        <path d="M17 16h1a2 2 0 0 0 2-2v-3a8 8 0 0 0-8-8"/>
+        <path d="M9 18c1.5 1.5 4.5 1.5 6 0"/>
+      </svg>
+    </span>
+    Natural-looking facial synchronization
+  </div>
 
-        <div class="quality-point">
-          <span>       ✦</span>     High-resolution output workflows
-        </div>
+  <div class="quality-point">
+    <span>
+      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="2"/>
+        <path d="M8 3v3M16 3v3M3 8h3M3 16h3M18 8h3M18 16h3M8 21v-3M16 21v-3"/>
+        <path d="m9 15 2-6 2 6m-3.3-2h2.6"/>
+      </svg>
+    </span>
+    High-resolution output workflows
+  </div>
 
-        <div class="quality-point">
-          <span>       ✦</span>     Attention to original visual details
-        </div>
+  <div class="quality-point">
+    <span>
+      <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 4h16v16H4z"/>
+        <circle cx="9" cy="9" r="2"/>
+        <path d="m20 15-5-5L5 20"/>
+        <path d="M15 4v3M4 15h3"/>
+      </svg>
+    </span>
+    Attention to original visual details
+  </div>
 
-      </div>
+</div>
 <!-- 
     <div class="comparison reveal">
 
@@ -1374,9 +1638,7 @@ footer {
 
 
 <!-- INDUSTRIES -->
-
 <section class="section" id="industries">
-
   <div class="container">
 
     <span class="section-label reveal">Who We Work With</span>
@@ -1389,47 +1651,119 @@ footer {
     <div class="industry-grid">
 
       <div class="industry reveal">
-        <div>▣</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6M7 19v2M17 19v2"/></svg></div>
         Advertising Agencies
       </div>
 
       <div class="industry reveal">
-        <div>▶</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4V8Z"/></svg></div>
         Film & Entertainment
       </div>
 
       <div class="industry reveal">
-        <div>◎</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9 5 3-5 3V9Z"/><path d="M8 3h8M8 21h8"/></svg></div>
         YouTube Creators
       </div>
 
       <div class="industry reveal">
-        <div>✧</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 16l4-5 3 3 6-8"/><path d="M14 6h4v4"/></svg></div>
         Marketing Agencies
       </div>
 
       <div class="industry reveal">
-        <div>▤</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
         E-learning Platforms
       </div>
 
       <div class="industry reveal">
-        <div>◈</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/><path d="M9 9h.01M15 9h.01"/></svg></div>
         Corporate Businesses
       </div>
 
       <div class="industry reveal">
-        <div>▣</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="12" rx="2"/><path d="M7 7V4h10v3M7 11h10M7 15h4M18 11v4"/></svg></div>
         Production Houses
       </div>
 
       <div class="industry reveal">
-        <div>◉</div>
+        <div><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4V8Z"/></svg></div>
         OTT & Streaming
       </div>
 
     </div>
+  </div>
+</section>
 
+
+
+<!-- PRICING -->
+<section class="section pricing-section" id="pricing">
+  <div class="container">
+    <div class="pricing-intro">
+      <span class="section-label reveal">Transparent, Pay-As-You-Go Pricing</span>
+      <h2 class="section-heading reveal">
+        Simple Pricing.<br><span class="gradient-text">Powerful Results.</span>
+      </h2>
+      <p class="section-description reveal">
+        Choose the workflow that fits your project. Pay based on the finished video duration,
+        with no subscription required.
+      </p>
+      <div class="poc-banner reveal">
+        <div class="poc-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4M7 6v12M11 3v18M15 7v10M19 5v14M23 10v4"/></svg></div>
+        <div>
+          <strong>Your first 1-minute proof of concept is free.</strong>
+          <span>See your video in your chosen language before you commit. Share your source video and the language you want to dub it into.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <article class="pricing-card featured reveal">
+        <span class="pricing-kicker">Bring Your Own Dub Track</span>
+        <h3>Lip Sync</h3>
+        <p class="plan-description">Already have a translated or dubbed audio track? We’ll synchronize the speaker’s lips to your audio.</p>
+        <div class="pricing-amount"><strong>$20</strong><span>/ finished video minute</span></div>
+        <p class="pricing-basis">For video supplied with its own dub track</p>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>AI-powered lip synchronization</li>
+          <li>Natural-looking mouth movements</li>
+          <li>Use your supplied language audio</li>
+          <li>Pay only for the video duration processed</li>
+        </ul>
+      </article>
+
+      <article class="pricing-card featured reveal">
+        <span class="pricing-kicker">Complete Dubbing Solution</span>
+        <h3>AI Dubbing + Voice Cloning + Lip Sync</h3>
+        <p class="plan-description">No dubbed audio yet? We can create an expressive, human-like translated voice track and synchronize it to your video.</p>
+        <div class="pricing-amount"><strong>$30</strong><span>/ finished video minute</span></div>
+        <p class="pricing-basis">Includes the Lip Sync service, plus generated dubbing</p>
+        <div class="pricing-divider"></div>
+        <ul class="pricing-features">
+          <li>Translated dub-track generation</li>
+          <li>Human-like vocal expression and delivery</li>
+          <li>Voice cloning to retain the original speaker’s vocal identity</li>
+          <li>AI lip synchronization with the generated audio</li>
+          <li>End-to-end video localization</li>
+        </ul>
+      </article>
+    </div>
+
+    
+    <div class="enterprise-card reveal">
+      <div>
+        <span class="pricing-kicker">For Agencies, Studios & High-Volume Teams</span>
+        <h3>Need LipSyncLabs at scale?</h3>
+        <p>Talk to us about enterprise volumes, custom workflows, integrations and dedicated support. We’ll work with you on a solution that fits your production needs.</p>
+      </div>
+      <a class="btn btn-primary" href="mailto:hello@lipsynclabs.com?subject=Enterprise%20Pricing%20Inquiry">Contact Enterprise</a>
+    </div>
+
+    <p class="pricing-footnote reveal">
+      The free proof of concept is limited to the first one-minute POC per new customer/project.
+      Voice cloning is subject to the speaker’s authorization.
+    </p>
   </div>
 </section>
 
@@ -1605,6 +1939,7 @@ footer {
         <a href="#services">Services</a>
         <a href="#technology">Technology</a>
         <a href="#industries">Industries</a>
+        <a href="#pricing">Pricing</a>
         <a href="#contact">Contact</a>
       </div>
 
@@ -1612,7 +1947,7 @@ footer {
 
     <div class="footer-bottom">
 
-      <span>© 2026 LipSync Labs. All Rights Reserved.</span>
+      <span>Copyright 2026 LipSync Labs. All Rights Reserved.</span>
 
       <a href="mailto:hello@lipsynclabs.com">
         hello@lipsynclabs.com
@@ -1635,13 +1970,13 @@ const navLinks = document.getElementById('navLinks');
 menuToggle.addEventListener('click', () => {
   navLinks.classList.toggle('open');
   menuToggle.textContent =
-    navLinks.classList.contains('open') ? '✕' : '☰';
+    navLinks.classList.contains('open') ? `<svg class="ui-icon menu-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>` : `<svg class="ui-icon menu-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>`;
 });
 
 document.querySelectorAll('.nav-links a').forEach(link => {
   link.addEventListener('click', () => {
     navLinks.classList.remove('open');
-    menuToggle.textContent = '☰';
+    menuToggle.innerHTML = `<svg class="ui-icon menu-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>`;
   });
 });
 
