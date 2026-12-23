@@ -265,22 +265,16 @@ nav {
 }
 
 
-/* Reliable language flag rendering on Chromium-based browsers.
-   Keep the flags visible and preserve the complete SVG artwork. */
-.language-pill .language-flag {
-  display: block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-  position: static !important;
+/* Inline vector flags: no image files, external URLs, or network requests. */
+.language-flag {
+  display: inline-block !important;
   width: 24px !important;
   height: 16px !important;
   min-width: 24px !important;
-  max-width: 24px !important;
   flex: 0 0 24px !important;
-  object-fit: contain !important;
-  object-position: center !important;
-  background: #ffffff !important;
-  border: 1px solid rgba(255,255,255,.22) !important;
-  border-radius: 3px !important;
-  box-shadow: 0 1px 4px rgba(0,0,0,.28) !important;
+  overflow: hidden;
+  border-radius: 2px;
+  vertical-align: middle;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.16);
 }
+.language-flag * { vector-effect: non-scaling-stroke; }
